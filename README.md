@@ -30,3 +30,11 @@ Na primeira execucao com cada modelo, ele sera baixado para a pasta `models` ao 
 | `--chunk` | `5` | Duracao, em segundos, de cada bloco de audio enviado para transcricao. Deve ser maior que zero. |
 
 O arquivo de saida recebe uma linha por trecho, no formato `[HH:mm:ss] texto`. O conteudo e acrescentado ao arquivo existente, sem apagar transcricoes anteriores. Para encerrar, pressione **Enter** ou **Ctrl+C**.
+
+## Testes
+
+Na raiz deste projeto, execute:
+
+```powershell
+dotnet test .\tests\WhisperTranscript.Tests\WhisperTranscript.Tests.csproj
+```
